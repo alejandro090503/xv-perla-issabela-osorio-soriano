@@ -1,8 +1,15 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ],
   "redirects": [
-    { "source": "/album", "destination": "https://panel-invitados-qr.vercel.app/subir/xv-perla-issabela-osorio-soriano", "permanent": false }
+    {
+      "source": "/album",
+      "destination": "https://chivent.com/e/zswXEbhxsmdXUSco?lang=es",
+      "permanent": false
+    }
   ]
 }

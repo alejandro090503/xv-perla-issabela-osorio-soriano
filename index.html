@@ -2219,12 +2219,12 @@ html,body{background:var(--bg);}
       </div>
       <div class="album-title">Fotos &amp; Recuerdos</div>
       <p class="album-text">Ay&uacute;dame a guardar cada momento: escanea el c&oacute;digo y sube aqu&iacute; las fotos y videos que tomes durante la fiesta.</p>
-      <!-- Álbum de Elysium: el QR abre /album → panel-invitados.vercel.app/subir/xv-perla-issabela-osorio-soriano -->
-      <div class="album-qr-box" data-fecha="2027-02-06">
+      <!-- Álbum propio de la clienta (Chivent) -->
+      <div class="album-qr-box">
         <div class="album-qr"><img src="qr-album.png" alt="C&oacute;digo QR del &aacute;lbum de fotos" style="width:172px;height:172px;border-radius:10px;display:block;"></div>
-        <a class="btn album-btn" href="/album" style="background:linear-gradient(135deg,var(--gold),#a8862a);">Subir mis fotos</a>
+        <a class="btn album-btn" href="https://chivent.com/e/zswXEbhxsmdXUSco?lang=es" target="_blank" rel="noopener" style="background:linear-gradient(135deg,var(--gold),#a8862a);">Subir mis fotos</a>
       </div>
-      <p class="album-aviso">El &aacute;lbum de fotos se habilita el d&iacute;a del evento. Regresa aqu&iacute; y sube todas tus fotos de la noche.</p>
+      
     </div>
   </section>
 
@@ -2780,7 +2780,7 @@ function initScrollReveal(){
 
   /* ── Álbum: QR borroso hasta el día del evento ── */
   var box = document.querySelector('.album-qr-box');
-  if(box){ var p = box.dataset.fecha.split('-'); if(new Date() < new Date(+p[0], +p[1]-1, +p[2], 0, 0, 0)) box.classList.add('bloqueado'); }
+  if(box && box.dataset.fecha){ var p = box.dataset.fecha.split('-'); if(new Date() < new Date(+p[0], +p[1]-1, +p[2], 0, 0, 0)) box.classList.add('bloqueado'); }
 
   /* ── Confeti al confirmar ── */
   window.__elyConfetti = function(){
